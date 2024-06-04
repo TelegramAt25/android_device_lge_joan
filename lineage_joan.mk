@@ -17,6 +17,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 # Inherit from joan device
 $(call inherit-product, device/lge/joan/device.mk)
 
+# include private signing keys
+-include vendor/niigo-priv/keys/keys.mk
+
 # Device identifiers
 PRODUCT_DEVICE := joan
 PRODUCT_NAME := lineage_joan
