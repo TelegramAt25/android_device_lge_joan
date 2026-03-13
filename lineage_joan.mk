@@ -26,6 +26,9 @@ $(call inherit-product, device/lge/joan/device.mk)
 # always append time of day
 LINEAGE_VERSION_APPEND_TIME_OF_DAY := true
 
+# excludes
+TARGET_EXCLUDE_ADB_ROOT := true
+
 # Device identifiers
 PRODUCT_DEVICE := joan
 PRODUCT_NAME := lineage_joan
