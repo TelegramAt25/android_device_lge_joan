@@ -28,6 +28,7 @@ LINEAGE_VERSION_APPEND_TIME_OF_DAY := true
 
 # excludes
 TARGET_EXCLUDE_ADB_ROOT := true
+TARGET_EXCLUDE_LOS_EXTRA_CLI_UTILS := true
 
 # Device identifiers
 PRODUCT_DEVICE := joan
