@@ -44,6 +44,9 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="joan_global_com-user 8.0.0 OPR1.170623.026 181381736b4e9 release-keys" \
     BuildFingerprint="lge/joan_global_com/joan:8.0.0/OPR1.170623.026/181381736b4e9:user/release-keys" \
     BuildFlavor="joan_global_com-user" \
-    DeviceName="joan"
+    DeviceName="joan" \
+    DeviceProduct="joan_global_com" \
+    SystemDevice="joan" \
+    SystemName="joan"
 
 PRODUCT_SYSTEM_PROPERTY_BLACKLIST += ro.product.model ro.vendor.product.model ro.product.system.model
